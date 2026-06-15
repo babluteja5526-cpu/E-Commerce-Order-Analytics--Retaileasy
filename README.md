@@ -116,8 +116,9 @@ A complete 12-section BRD was authored, covering:
 
 ## 📊 Power BI Dashboard
 
-**KPI Cards:** Total Orders (99,441) | Cancellation Rate (0.63%) | Avg. Delivery Delay (8.87 days) | Avg. Review Score (4.09)
+<img width="652" height="371" alt="image" src="https://github.com/user-attachments/assets/1b14ed90-5d13-4d0a-8459-a183cb1cf114" />
 
+**KPI Cards:** Total Orders (99,441) | Cancellation Rate (0.63%) | Avg. Delivery Delay (8.87 days) | Avg. Review Score (4.09)
 **Visuals:**
 - Cancelled Orders by Product Category
 - Order Volume by Month (peak in November)
